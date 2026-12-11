@@ -250,6 +250,15 @@ python3 examples/verification_formulas.py
 
 ---
 
+## Need live data? → WeatherXM Agent API
+
+FACT tells you which forecast model has been most accurate at a location. The [WeatherXM Agent API](https://agent.weatherxm.com) returns that model's **live** forecast, plus current ground truth from the nearest WeatherXM station.
+
+- No account, no API key. Pay per call in USDC on Base (x402 v2): **$0.005–$0.015**, and the FACT lookup is free.
+- REST: `GET https://agent.weatherxm.com/api/forecast/best?lat=37.98&lon=23.73&variable=temperature`
+- MCP: `claude mcp add --transport http weatherxm-agent https://agent.weatherxm.com/mcp`
+- Docs: [agent.weatherxm.com](https://agent.weatherxm.com) · [openapi.json](https://agent.weatherxm.com/openapi.json) · [llms.txt](https://agent.weatherxm.com/llms.txt) · Testnet: `https://agent-testnet.weatherxm.com`
+
 ## 6. Repository Structure
 
 ```text
